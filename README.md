@@ -63,3 +63,6 @@ Always **save in game** after using cheats, then restart the game to confirm eve
 - Close Cheat Engine completely before playing online games.
 - *Paintings to Wall* resets painting positions. Do not press it after placing them.
 - Use at your own risk. Always keep a backup save.
+
+## Support
+If this trainer helped you, you can support development with a coffee: https://ko-fi.com/pinofou

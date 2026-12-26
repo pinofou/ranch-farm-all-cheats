@@ -1,14 +1,17 @@
-# Ranch Farm and Store Simulator — All Cheats
+# Ranch Farm and Store Simulator Cheat / Trainer — Free Download
 
-Offline Cheat Engine trainer by **Vaios**.
+**Ranch Farm and Store Simulator cheats:** free Cheat Engine trainer / cheat table by **pinofou**. Money cheat, diamonds cheat, max level, all 38 paintings, pets max level.
+
+Keywords: ranch farm and store simulator cheat, trainer, cheat engine table, money, diamonds, paintings, download
 
 ## Features
-- **ALL CHEATS** button — runs everything below at once
-- Max Level / EXP 99999
-- Money 999999999
-- Diamonds 99999
+
+- **ALL CHEATS** — everything below in one click
+- **Max Level / EXP 99999**
+- **Money 999999999**
+- **Diamonds 99999**
 - **All Paintings (38)** — adds every NPC painting you are missing
-- Paintings to Wall — moves all paintings to a grid on the shop wall
+- **Paintings to Wall** — moves all paintings to a grid on the shop wall
 - **Pets Max Level 20** — dog and cat level 20, full hunger
 
 ## Requirements
@@ -45,7 +48,7 @@ The cheats will say *"Mono not active"* until you do this:
 - **Max Level / EXP 99999** — then sell 1 item at the till to level up.
 - **Money 999999999** — then buy or sell 1 item to refresh the money display.
 - **Diamonds 99999** — you must claim 1 challenge first (so the diamond balance exists), then close and reopen the Challenges panel.
-- **All Paintings (38)** — adds all missing paintings. You need to own at least 1 painting first (buy one from the NPC). Then **save, close the game completely and reopen it**. The paintings will be stacked at your first painting's position.
+- **All Paintings (38)** — adds all missing paintings. You need to own at least 1 painting first (buy one from the NPC). Then **close the game completely and reopen it**. The paintings will be stacked at your first painting's position.
 - **Paintings to Wall** — if the paintings are hidden/stacked, press this, then save and restart. They will appear in a grid on the shop wall, floating in the air. Move each one onto a wall yourself.
 - **Pets Max Level 20** — dog and cat go to level 20 with full hunger. Save and restart to see it in the tablet -> Guardian tab.
 
@@ -68,4 +71,46 @@ Always **save in game** after using cheats, then restart the game to confirm eve
 If this trainer helped you, you can support development with a coffee: https://ko-fi.com/pinofou
 
 ## Premium version
-Unlock All + Wood 99999: https://ko-fi.com/s/6aa86130d7
+Unlock All + Wood 99999 + Remove Trees + Cure Sick Plants + Never Sick + Clean Waste: https://ko-fi.com/s/6aa86130d7
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -66,3 +66,6 @@ Always **save in game** after using cheats, then restart the game to confirm eve
 
 ## Support
 If this trainer helped you, you can support development with a coffee: https://ko-fi.com/pinofou
+
+## Premium version
+Unlock All + Wood 99999: https://ko-fi.com/s/6aa86130d7
